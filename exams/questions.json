@@ -1,0 +1,812 @@
+{
+  "version": 2,
+  "sources": {
+    "ornek": "27.10.2025 tarihli örnek test",
+    "form": "ATA 101 ders bilgi formu"
+  },
+  "groups": [
+    {
+      "id": "ornek",
+      "title": "Örnek test",
+      "exam": "practice",
+      "note": "PDF’deki anahtar aktarılmıştır. 3, 15 ve 17. sorularda açıklamayı okuyun."
+    },
+    {
+      "id": "alistirma",
+      "title": "Alıştırmalar",
+      "exam": "practice"
+    }
+  ],
+  "topics": [
+    {
+      "id": "kurumlar",
+      "title": "Islahat, inkılap ve kurumlar",
+      "lesson": "kurumlar"
+    },
+    {
+      "id": "mesrutiyet",
+      "title": "Tanzimat’tan Meşrutiyet’e",
+      "lesson": "mesrutiyet"
+    },
+    {
+      "id": "balkanlar",
+      "title": "Trablusgarp ve Balkan savaşları",
+      "lesson": "balkanlar"
+    },
+    {
+      "id": "mondros",
+      "title": "Dünya Savaşı’ndan Mondros’a",
+      "lesson": "mondros"
+    },
+    {
+      "id": "kongreler",
+      "title": "Yerel direnişten ortak temsile",
+      "lesson": "kongreler"
+    },
+    {
+      "id": "meclis",
+      "title": "Misak-ı Millî ve ilk TBMM",
+      "lesson": "meclis"
+    },
+    {
+      "id": "lozan",
+      "title": "Cephelerden barış masasına",
+      "lesson": "lozan"
+    }
+  ],
+  "papers": [
+    {
+      "id": "ornek",
+      "title": "27.10.2025 · Güz örnek testi",
+      "exam": "practice",
+      "file": "exams/archive/2026/vize.pdf",
+      "note": "PDF yazarı Manus AI olarak belirtilmiş. Resmî sınav olduğu doğrulanmadı."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ornek-1",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "balkanlar"
+      ],
+      "number": "1",
+      "stem": "Balkan Devletlerinin, Balkan Savaşlarında Osmanlı Devleti’nden aldıkları toprakları kendi aralarında paylaştıkları antlaşma aşağıdakilerden hangisidir?",
+      "options": [
+        "Londra Antlaşması",
+        "Atina Antlaşması",
+        "İstanbul Antlaşması",
+        "Bükreş Antlaşması",
+        "Uşi Antlaşması"
+      ],
+      "answer": 3,
+      "why": "PDF’deki cevap anahtarı “Bükreş Antlaşması” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 1",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-2",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "balkanlar"
+      ],
+      "number": "2",
+      "stem": "I. Sömürgecilik anlayışı II. Milliyetçilik düşüncesi III. Panslavizm politikası Yukarıdakilerden hangisi ya da hangileri I. Balkan Savaşı’nın sebepleri arasında yer alır?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II, III"
+      ],
+      "answer": 4,
+      "why": "PDF’deki cevap anahtarı “I, II, III” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 2",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-3",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "balkanlar"
+      ],
+      "number": "3",
+      "stem": "Osmanlı Devleti’nin Trablusgarp Savaşı’nı kaybetme sebepleri arasında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        "Donanmasının yetersiz oluşu",
+        "Trablusgarp’taki birliklerin Yemen’deki isyana gönderilmesi",
+        "Karadan yardım gönderme ihtimalinin olmayışı",
+        "Balkan Savaşları’nın başlaması",
+        "Bölge halkından yeterince destek alınamaması"
+      ],
+      "answer": 3,
+      "why": "PDF’deki cevap anahtarı “Balkan Savaşları’nın başlaması” seçeneğini işaretler. Balkan Savaşı’nın başlaması Uşi sürecini hızlandırdığı için bu yanıt tartışmalıdır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 3",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-4",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "balkanlar"
+      ],
+      "number": "4",
+      "stem": "Birinci Balkan Savaşları’ndan sonra Osmanlı’da bir fikir akımı önemini kaybederken başka fikir akım etkisini arttırmıştır. Bahsi geçen bu akımlar sırasıyla hangileridir?",
+      "options": [
+        "Osmanlıcılık – Türkçülük",
+        "İslamcılık – Türkçülük",
+        "Batıcılık – İslamcılık",
+        "Âdem-i Merkeziyetçilik – Batıcılık",
+        "İslamcılık – Osmanlıcılık"
+      ],
+      "answer": 0,
+      "why": "PDF’deki cevap anahtarı “Osmanlıcılık – Türkçülük” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 4",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-5",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "5",
+      "stem": "II. Abdülhamit döneminde Osmanlı modernleşme çabaları devam etmiş ve belli alanlarda kayda değer ilerlemeler sağlanmıştır. Aşağıdakilerden hangisi bunun en önemli örneğidir?",
+      "options": [
+        "Eğitim faaliyetleri",
+        "Basın-yayın özgürlüğü",
+        "Askerlik alanındaki yenilikler",
+        "Parlamenter sistemin gelişmesi",
+        "Ekonominin iyiye gitmesi"
+      ],
+      "answer": 0,
+      "why": "PDF’deki cevap anahtarı “Eğitim faaliyetleri” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 5",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-6",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "6",
+      "stem": "Osmanlı Devleti’nin kurtuluşunun parlamenter sistemde olduğunu savunan ve Abdülaziz devrindeki faaliyetleri ile Meşrutiyetin ilanına giden sürece büyük katkı sağlayan grubun adı aşağıdakilerden hangisidir?",
+      "options": [
+        "Nizam-ı Cedid",
+        "Köprülüler",
+        "Genç Osmanlılar (Yeni Osmanlılar)",
+        "İttihat ve Terakki",
+        "Zabitan Grubu"
+      ],
+      "answer": 2,
+      "why": "PDF’deki cevap anahtarı “Genç Osmanlılar (Yeni Osmanlılar)” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 6",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-7",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "7",
+      "stem": "Tanzimat Fermanı’nın alt yapısını hazırlayan ve iktidarı sırasında pek çok yeniliğe imza atan reformist padişah aşağıdakilerden hangisidir?",
+      "options": [
+        "III. Selim",
+        "II. Abdülhamit",
+        "II. Mahmut",
+        "Abdülmecit",
+        "I. Mustafa"
+      ],
+      "answer": 2,
+      "why": "PDF’deki cevap anahtarı “II. Mahmut” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 7",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-8",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "8",
+      "stem": "Osmanlı tarihinde yayınlanan ilk resmî gazete aşağıdakilerden hangisidir?",
+      "options": [
+        "Tercüman-ı Ahval",
+        "Takvim-i Vekayi",
+        "Tasvir-i Efkâr",
+        "Ceride-i Havadis",
+        "Peyam-ı Sabah"
+      ],
+      "answer": 1,
+      "why": "PDF’deki cevap anahtarı “Takvim-i Vekayi” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 8",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-9",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "9",
+      "stem": "I.Meşrutiyet döneminde kabul edilen ve II. Abdülhamit tarafından yürürlüğe konulan Osmanlı Devleti’nin ilk anayasası hangisidir?",
+      "options": [
+        "Tanzimat Fermanı",
+        "Islahat Fermanı",
+        "Sened-i İttifak",
+        "Kanun-i Esasi",
+        "Teşkilat-ı Esasiye"
+      ],
+      "answer": 3,
+      "why": "PDF’deki cevap anahtarı “Kanun-i Esasi” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 9",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-10",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "10",
+      "stem": "Aşağıdaki fikir akımlarından hangisi, Osmanlı Devleti’nin tüm unsurlarını eşit vatandaşlık çerçevesinde bir arada tutmayı amaçlamıştır?",
+      "options": [
+        "İslamcılık",
+        "Batıcılık",
+        "Osmanlıcılık",
+        "Türkçülük",
+        "Ümmetçilik"
+      ],
+      "answer": 2,
+      "why": "PDF’deki cevap anahtarı “Osmanlıcılık” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 10",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-11",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "11",
+      "stem": "Aşağıdakilerden hangisi Tanzimat ve Islahat Fermanları ile amaçlanan Osmanlıcılık anlayışına ters düşer?",
+      "options": [
+        "Müslüman ve gayrimüslimlere eşit haklar verilmesi",
+        "Azınlıklara yerel yönetimlerde söz hakkı tanınması",
+        "Tek bir dinin üstün tutulması",
+        "Vergi adaletinin sağlanması",
+        "Kanun önünde eşitlik sağlanması"
+      ],
+      "answer": 2,
+      "why": "PDF’deki cevap anahtarı “Tek bir dinin üstün tutulması” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 1 · Soru 11",
+      "paper": "exams/archive/2026/vize.pdf#page=1",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-12",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "kurumlar"
+      ],
+      "number": "12",
+      "stem": "I.Ahmet Döneminde (1603-1617) uygulamaya konan ekber ve erşed sistemi hangi amaca yöneliktir?",
+      "options": [
+        "Yeniçeri Ocağı’nı kaldırmak",
+        "Batılı tarzda reformlar yapmak",
+        "En yaşlı ve tecrübeli şehzadelerin tahta çıkmasını sağlamak",
+        "Şehzadeleri sancaklara göndermek",
+        "Kadınların saray yönetimindeki gücünü artırmak"
+      ],
+      "answer": 2,
+      "why": "PDF’deki cevap anahtarı “En yaşlı ve tecrübeli şehzadelerin tahta çıkmasını sağlamak” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 12",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-13",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "kurumlar"
+      ],
+      "number": "13",
+      "stem": "Osmanlı Devleti’nde şehzadelerin sancağa çıkma geleneğine son verilmesi aşağıdakilerden hangisine sebep olmuştur?",
+      "options": [
+        "Şehzadelerin askeri tecrübe kazanmalarına",
+        "Şehzadelerin merkezi eğitim alması ancak yönetim deneyimi kazanamamasına",
+        "Osmanlı toplum yapısında sınıflaşmanın artmasına",
+        "Padişahların halkla iç içe olmasına",
+        "Osmanlı maliyesinin güçlenmesine"
+      ],
+      "answer": 1,
+      "why": "PDF’deki cevap anahtarı “Şehzadelerin merkezi eğitim alması ancak yönetim deneyimi kazanamamasına” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 13",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-14",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "kurumlar"
+      ],
+      "number": "14",
+      "stem": "Aşağıdakilerden hangisi Osmanlı Devleti’nin yıkılma sebepleri arasında yer almaz?",
+      "options": [
+        "Artan savaş masrafları",
+        "Saray kadınlarının yönetime müdahalesi",
+        "Yeniçerilerin isyanı",
+        "Liyakatsiz devlet adamlarının göreve gelmesi",
+        "Devşirme sisteminin kullanılması"
+      ],
+      "answer": 4,
+      "why": "PDF’deki cevap anahtarı “Devşirme sisteminin kullanılması” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 14",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-15",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "kurumlar"
+      ],
+      "number": "15",
+      "stem": "I. Coğrafi Keşifler II. Sanayi Devrimi III. Tımar Sisteminin Bozulması IV. Fransız İhtilali V. Azınlıkların faaliyetleri Yukarıdakilerden hangisi veya hangileri Osmanlı Devleti’nin çöküş sürecine etki eden dış sebeplerden değildir?",
+      "options": [
+        "I ve II",
+        "I ve V",
+        "III ve V",
+        "I ve III",
+        "IV ve V"
+      ],
+      "answer": 3,
+      "why": "PDF’deki cevap anahtarı “I ve III” seçeneğini işaretler. Coğrafi Keşifler dış etkendir. Bu nedenle kaynak anahtarı soru köküyle çelişir.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 15",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-16",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "16",
+      "stem": "Aşağıdakilerden hangisi II. Meşrutiyet Dönemi’nin önemli siyasî gelişmelerinden biri değildir?",
+      "options": [
+        "31 Mart Olayı",
+        "Kanun-i Esasi değişiklikleri",
+        "Meclis-i Mebusan’ın açılması",
+        "Meclis-i Ayan’ın kapatılması",
+        "Siyasi partilerin kurulması"
+      ],
+      "answer": 3,
+      "why": "PDF’deki cevap anahtarı “Meclis-i Ayan’ın kapatılması” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 16",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-17",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "17",
+      "stem": "II.Meşrutiyet Dönemi’nde Osmanlıcılık düşüncesinin önemini kaybetmesi sonucunda aşağıdaki fikir akımlarından hangisi ortaya çıkmıştır?",
+      "options": [
+        "Türkçülük",
+        "İslamcılık",
+        "Batıcılık",
+        "Ümmetçilik",
+        "Sosyalizm"
+      ],
+      "answer": 0,
+      "why": "PDF’deki cevap anahtarı “Türkçülük” seçeneğini işaretler. Türkçülüğün bu dönemde güçlenmesi ile ilk kez ortaya çıkması farklıdır.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 17",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "ornek-18",
+      "group": "ornek",
+      "type": "mcq",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "number": "18",
+      "stem": "Aşağıdakilerden hangisi 1876 tarihli Kanun-ı Esasi ile getirilen yeniliklerden biridir?",
+      "options": [
+        "Saltanatın kaldırılması",
+        "İlk Osmanlı parlamentosu olan Meclis-i Mebusan’ın oluşturulması",
+        "Şeriat hükümlerinin tamamen kaldırılması",
+        "Padişahın görev süresinin sınırlandırılması",
+        "Seçme ve seçilme yaşının 18’e indirilmesi"
+      ],
+      "answer": 1,
+      "why": "PDF’deki cevap anahtarı “İlk Osmanlı parlamentosu olan Meclis-i Mebusan’ın oluşturulması” seçeneğini işaretler. Bu anahtar resmî olarak doğrulanmamıştır.",
+      "ref": "Örnek test · 27.10.2025 · s. 2 · Soru 18",
+      "paper": "exams/archive/2026/vize.pdf#page=2",
+      "sources": [
+        "ornek"
+      ]
+    },
+    {
+      "id": "alistirma-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "kurumlar"
+      ],
+      "stem": "Tahta geçişte kıdemi öne çıkaran uygulama hangisidir?",
+      "options": [
+        "Ekber ve erşed",
+        "Sancak eğitimi",
+        "Tımar"
+      ],
+      "answer": 0,
+      "why": "Hanedan üyelerinin yaş ve olgunluğu veraset ölçütüdür.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 1–3",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "kurumlar"
+      ],
+      "stem": "Mevcut bir kurumun işleyişini düzeltme amacı hangi terimle karşılanır?",
+      "options": [
+        "Mütareke",
+        "Islahat",
+        "Seferberlik"
+      ],
+      "answer": 1,
+      "why": "Islahat kurumun aksayan yönünü düzeltir.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 1–3",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "stem": "Bir düşünür bütün dinlerden tebaayı ortak siyasi kimlikte toplamak istiyor. Hangi akıma yakındır?",
+      "options": [
+        "Türkçülük",
+        "İslamcılık",
+        "Osmanlıcılık"
+      ],
+      "answer": 2,
+      "why": "Ortak bağ Osmanlı vatandaşlığıdır.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 3–4",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-4",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "mesrutiyet"
+      ],
+      "stem": "1908’de anayasal düzenin yeniden işlemesi hangi dönemi başlatır?",
+      "options": [
+        "II. Meşrutiyet",
+        "Tanzimat",
+        "I. Meşrutiyet"
+      ],
+      "answer": 0,
+      "why": "İlk ilan 1876’da yapıldı, meclis 1908’de yeniden toplandı.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 3–4",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-5",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "balkanlar"
+      ],
+      "stem": "Bir belgede İtalya ve Osmanlı’nın 1912’de savaşı bitirdiği yazıyor. Hangi antlaşmadır?",
+      "options": [
+        "Londra",
+        "Uşi",
+        "Bükreş"
+      ],
+      "answer": 1,
+      "why": "Uşi Trablusgarp Savaşı’nı kapattı.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 5",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-6",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "balkanlar"
+      ],
+      "stem": "Birinci Balkan Savaşı’nı bitiren belge hangisidir?",
+      "options": [
+        "İstanbul Antlaşması",
+        "Mudanya Mütarekesi",
+        "Londra Antlaşması"
+      ],
+      "answer": 2,
+      "why": "Londra ilk savaşı kapattı, paylaşım anlaşmazlığı sürdü.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 5",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-7",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "mondros"
+      ],
+      "stem": "Mondros’un hangi hükmü stratejik bölgelerin işgaline dayanak sağladı?",
+      "options": [
+        "7. madde",
+        "Esir değişimi",
+        "Terhis düzenlemesi"
+      ],
+      "answer": 0,
+      "why": "Güvenlik tehdidi gerekçesinin kapsamı geniş yorumlanabildi.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 6–8",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-8",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "mondros"
+      ],
+      "stem": "İtilaf kuvvetlerinin Rusya ile deniz bağlantısı kurma hedefi hangi cepheyle ilgilidir?",
+      "options": [
+        "Kanal",
+        "Çanakkale",
+        "Irak"
+      ],
+      "answer": 1,
+      "why": "Boğazların açılması Karadeniz yolunu sağlayacaktı.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 6–8",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-9",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "kongreler"
+      ],
+      "stem": "Bir yerel cemiyet ülke çapında ortak bir çatıya hangi kongrede katıldı?",
+      "options": [
+        "Balıkesir",
+        "Alaşehir",
+        "Sivas"
+      ],
+      "answer": 2,
+      "why": "Sivas’ta müdafaa cemiyetleri birleşti.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 9–10",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-10",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "kongreler"
+      ],
+      "stem": "Amasya Genelgesi’nde bağımsızlığı sağlayacak güç nasıl tanımlanır?",
+      "options": [
+        "Milletin azim ve kararı",
+        "Yabancı manda yönetimi",
+        "İtilaf donanması"
+      ],
+      "answer": 0,
+      "why": "Genelge kurtuluş için milletin iradesini esas alır.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 9–10",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-11",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "meclis"
+      ],
+      "stem": "İlk TBMM’nin vekilleri kendisinin seçip denetlemesi neyi örnekler?",
+      "options": [
+        "Mutlak monarşi",
+        "Meclis hükûmeti",
+        "Yabancı himaye"
+      ],
+      "answer": 1,
+      "why": "Yürütme doğrudan meclise bağlıdır.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 11–12",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-12",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "meclis"
+      ],
+      "stem": "Kapitülasyonların reddi hangi hedefle doğrudan bağlantılıdır?",
+      "options": [
+        "Hanedan veraseti",
+        "Bölgesel temsil",
+        "Tam bağımsızlık"
+      ],
+      "answer": 2,
+      "why": "Yabancı ayrıcalıkları devletin hukuk ve ekonomi alanındaki yetkisini sınırlar.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 11–12",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-13",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lozan"
+      ],
+      "stem": "Sakarya’dan sonra Batı Cephesi’nde stratejik saldırı hangi harekâtla başladı?",
+      "options": [
+        "Büyük Taarruz",
+        "Birinci İnönü",
+        "İkinci İnönü"
+      ],
+      "answer": 0,
+      "why": "İnönü muharebeleri Sakarya’dan önceydi. Büyük Taarruz 1922’de başladı.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 13–14",
+      "sources": [
+        "form"
+      ]
+    },
+    {
+      "id": "alistirma-14",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": [
+        "lozan"
+      ],
+      "stem": "Lozan’da hangi konu sonraki görüşmelere bırakıldı?",
+      "options": [
+        "Kapitülasyonların kaldırılması",
+        "Musul",
+        "Barışın imzalanması"
+      ],
+      "answer": 1,
+      "why": "Türkiye ile İngiltere Irak sınırı için görüşmelere devam edecekti.",
+      "ref": "Alıştırma · ATA 101 ders bilgi formu · Hafta 13–14",
+      "sources": [
+        "form"
+      ]
+    }
+  ]
+}

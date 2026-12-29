@@ -1,0 +1,51 @@
+<header class="lesson-head">
+<span class="chip chip--final">Final · Hafta 13–14</span>
+<a href="https://github.com/AkdenizOS/ATA-101-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-I/blob/main/resources/ders-bilgi-formu.pdf">Ders bilgi formu</a>
+<h1>Cephelerden barış masasına</h1>
+<p class="lead">Bir ordunun ilerleyişi durduğunda hangi sorunlar hâlâ masadadır? Cephe, ateşkes ve barış belgelerini sırayla incele.</p>
+</header>
+<article class="lesson">
+<section class="lsec" id="lozan-1" data-min="3">
+<h2>Üç cephe</h2>
+<p>Doğu’da Kâzım Karabekir komutasındaki kuvvetler Ermenistan’a karşı savaştı ve Gümrü Antlaşması imzalandı. Güney’de yerel direniş öne çıktı. Fransa ile 1921 Ankara Antlaşması bu cephede çatışmayı büyük ölçüde bitirdi.</p>
+<div class="box box--intuition">Batı’da Yunan ordusuna karşı düzenli birlikler belirleyici oldu. Cepheyi bulmak için karşı tarafı ve belgeyi birlikte kullan.</div>
+<div id="akis-lozan"></div>
+</section>
+<section class="lsec" id="lozan-2" data-min="3">
+<h2>Savunmadan taarruza</h2>
+<p>İnönü muharebeleri düzenli ordunun savunma kapasitesini gösterdi. Sakarya’da Yunan ilerleyişi durduruldu. Büyük Taarruz ile Türk ordusu inisiyatifi aldı ve Batı Anadolu’nun kurtuluşunu sağladı.</p>
+<div class="box box--rule">$1922-1921=1$ yıl farkı, Sakarya ile Büyük Taarruz arasında hazırlık dönemi olduğunu hatırlatır.</div>
+<div class="quiz" id="lozan-kontrol-1">
+<p class="quiz__q">Gümrü Antlaşması hangi cepheyle ilişkilidir?</p>
+<button class="quiz__opt">Güney<span class="why">Güney’de Fransa ile Ankara Antlaşması öne çıkar.</span></button>
+<button class="quiz__opt" data-correct>Doğu<span class="why">Ermenistan’la savaşın ardından imzalandı.</span></button>
+</div>
+</section>
+<section class="lsec" id="lozan-3" data-min="3">
+<h2>İki masa</h2>
+<p>11 Ekim 1922 Mudanya Mütarekesi çatışmayı durdurdu ve Doğu Trakya’nın devrini düzenledi. 24 Temmuz 1923 Lozan Barış Antlaşması’nda kapitülasyonlar kaldırıldı. Musul konusu ise sonraki görüşmelere kaldı.</p>
+<div class="box box--trap">Bir barış antlaşması (peace treaty) imzalanması bütün sınır sorunlarının aynı gün çözüldüğü anlamına gelmez.</div>
+<div class="box box--example"><b>Örnek çözüm</b> Gümrük ve yabancı ayrıcalıklarıyla ilgili bir madde için Lozan metnine bak.</div>
+<div class="quiz" id="lozan-kontrol-2">
+<p class="quiz__q">Doğu Trakya’nın savaşılmadan devri hangi belgeyle düzenlendi?</p>
+<button class="quiz__opt" data-correct>Mudanya<span class="why">Mudanya ateşkesin uygulanmasını düzenledi.</span></button>
+<button class="quiz__opt">Gümrü<span class="why">Gümrü doğu sınırı ile ilgilidir.</span></button>
+</div>
+</section>
+</article>
+<script>
+(() => {
+  const events = ["Sakarya|İlerleyişi durdur", "Büyük Taarruz|İnisiyatifi al", "Mudanya|Çatışmayı durdur", "Lozan|Barış koşullarını belirle"].map(event => event.split("|"));
+  Lab.stepper(document.getElementById("akis-lozan"), {
+    title: "Sıradaki adımı tahmin et",
+    frames: events.map(([name, caption], index) => ({
+      trail: events.slice(0, index + 1).map(([label]) => label).join(" → "),
+      caption: name + " · " + caption
+    })),
+    render(frame, index, stage) {
+      stage.style.color = "var(--accent)";
+      stage.textContent = frame.trail;
+    }
+  });
+})();
+</script>

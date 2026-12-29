@@ -1,0 +1,133 @@
+{
+  "version": 2,
+  "code": "ATA 101",
+  "slug": "ata-101",
+  "repo": "ATA-101-Ataturk-Ilkeleri-ve-Inkilap-Tarihi-I",
+  "title": "Atatürk İlkeleri ve İnkılap Tarihi I",
+  "program": "cse",
+  "year": 1,
+  "lead": "Osmanlı yenileşmesinden Lozan’a uzanan süreci kurumlar, cepheler ve kararlar üzerinden incele.",
+  "start": {
+    "title": "İlk dersten başla",
+    "page": "?konu=kurumlar"
+  },
+  "questions": "exams/questions.json",
+  "parts": [
+    {
+      "title": "Vize · Osmanlı’dan Mondros’a",
+      "exam": "vize",
+      "items": [
+        {
+          "kind": "lesson",
+          "title": "Islahat, inkılap ve kurumlar",
+          "slug": "kurumlar",
+          "file": "lessons/kurumlar.html",
+          "lecture": "Hafta 1–3",
+          "min": 9,
+          "desc": "Bir şehzade devlet yönetimini nerede öğrenir? Bu soru, bir kurum değiştiğinde hangi becerilerin kaybolabileceğini gösterir."
+        },
+        {
+          "kind": "lesson",
+          "title": "Tanzimat’tan Meşrutiyet’e",
+          "slug": "mesrutiyet",
+          "file": "lessons/mesrutiyet.html",
+          "lecture": "Hafta 3–4",
+          "min": 9,
+          "desc": "Bir gazetenin yayımlanması, bir fermanın okunması ve bir meclisin açılması yönetimi nasıl farklı biçimlerde etkiler?"
+        },
+        {
+          "kind": "lesson",
+          "title": "Trablusgarp ve Balkan savaşları",
+          "slug": "balkanlar",
+          "file": "lessons/balkanlar.html",
+          "lecture": "Hafta 5",
+          "min": 9,
+          "desc": "Bir cepheye asker ulaştırmak ile kazanılan toprağı müttefikler arasında bölüşmek iki ayrı sorundur. Antlaşmayı bulmak için önce sorunu belirle."
+        },
+        {
+          "kind": "lesson",
+          "title": "Dünya Savaşı’ndan Mondros’a",
+          "slug": "mondros",
+          "file": "lessons/mondros.html",
+          "lecture": "Hafta 6–8",
+          "min": 9,
+          "desc": "Bir donanma neden dar bir boğazdan geçmek ister? Haritada hedefi ve hedefe giden yolu ayrı ayrı işaretle."
+        }
+      ]
+    },
+    {
+      "title": "Final · Millî Mücadele",
+      "exam": "final",
+      "items": [
+        {
+          "kind": "lesson",
+          "title": "Yerel direnişten ortak temsile",
+          "slug": "kongreler",
+          "file": "lessons/kongreler.html",
+          "lecture": "Hafta 9–10",
+          "min": 9,
+          "desc": "Bir kasabada miting düzenlemekle ülke adına karar almak arasında hangi örgütlenme adımları var?"
+        },
+        {
+          "kind": "lesson",
+          "title": "Misak-ı Millî ve ilk TBMM",
+          "slug": "meclis",
+          "file": "lessons/meclis.html",
+          "lecture": "Hafta 11–12",
+          "min": 9,
+          "desc": "Bir hedefi kabul eden meclis ile o hedef için mücadeleyi yöneten meclisi hangi ipuçlarıyla ayırırsın?"
+        },
+        {
+          "kind": "lesson",
+          "title": "Cephelerden barış masasına",
+          "slug": "lozan",
+          "file": "lessons/lozan.html",
+          "lecture": "Hafta 13–14",
+          "min": 9,
+          "desc": "Bir ordunun ilerleyişi durduğunda hangi sorunlar hâlâ masadadır? Cephe, ateşkes ve barış belgelerini sırayla incele."
+        }
+      ]
+    },
+    {
+      "title": "Tekrar",
+      "items": [
+        {
+          "kind": "questions",
+          "title": "Örnek test ve alıştırmalar"
+        },
+        {
+          "kind": "note",
+          "title": "Ders bilgileri",
+          "file": "course-info.md"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "Ders bilgi formu",
+      "file": "resources/ders-bilgi-formu.pdf",
+      "group": "Program"
+    },
+    {
+      "title": "Genelgeler ve kongreler",
+      "file": "resources/notes/kongreler.jpg",
+      "group": "Özet notlar"
+    },
+    {
+      "title": "Temsil Heyeti ve Amasya Görüşmeleri",
+      "file": "resources/notes/temsil.jpg",
+      "group": "Özet notlar"
+    },
+    {
+      "title": "Misak-ı Millî ve TBMM",
+      "file": "resources/notes/misak.jpg",
+      "group": "Özet notlar"
+    },
+    {
+      "title": "Ayaklanmalara karşı tedbirler",
+      "file": "resources/notes/tedbirler.jpg",
+      "group": "Özet notlar"
+    }
+  ]
+}
